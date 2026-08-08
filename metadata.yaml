@@ -1,0 +1,8 @@
+name: astrbot_plugin_web_game_player
+display_name: 网页小游戏玩家
+desc: 为 LLM 提供受控网页小游戏的打开、观察、点击、输入、按键和截图能力。
+short_desc: 让 Bot 通过浏览器直接玩网页小游戏。
+version: 1.0.0
+astrbot_version: ">=4.26,<5"
+author: local
+repo: https://github.com/Ling-LA/astrbot_plugin_web_game_player

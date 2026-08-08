@@ -1,0 +1,9 @@
+{
+  "enabled": {"description": "启用网页小游戏能力", "type": "bool", "default": true},
+  "default_url": {"description": "默认游戏网址", "type": "string", "default": "https://play.mukunjin.com/"},
+  "google_safe_browsing_api_key": {"description": "可选的 Google Safe Browsing API Key；配置后增加在线恶意网址检测", "type": "string", "default": ""},
+  "browser_executable": {"description": "Edge/Chrome 浏览器程序路径", "type": "string", "default": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"},
+  "viewport_width": {"description": "游戏窗口宽度", "type": "int", "default": 1440},
+  "viewport_height": {"description": "游戏窗口高度", "type": "int", "default": 1000},
+  "max_page_text_chars": {"description": "返回给 LLM 的页面文字上限", "type": "int", "default": 12000}
+}
